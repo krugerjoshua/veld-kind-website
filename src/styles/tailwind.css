@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("/fonts/BodoniModa-Regular.woff2") format("woff2");
+}
+body {
+  font-family: "Bodoni Moda", serif;
+}
